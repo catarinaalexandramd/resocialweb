@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Endereço</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="conteudo">
+
+    <h1>Cadastrar Endereço</h1>
+
+    <form action="inserirEndereco.jsp" method="post">
+
+        <div id="logradouro">
+            <label>Informe o logradouro</label>
+            <input type="text" name="logradouro" maxlength="100" placeholder="Logradouro (rua, avenida...)" required>
+        </div>
+
+        <div id="bairro">
+            <label>Informe o bairro</label>
+            <input type="text" name="bairro" maxlength="60" placeholder="Bairro">
+        </div>
+
+        <div id="complemento">
+            <label>Informe o complemento</label>
+            <input type="text" name="complemento" maxlength="100" placeholder="Complemento">
+        </div>
+
+        <div id="numero">
+            <label>Informe o número</label>
+            <input type="text" name="numero" maxlength="10" placeholder="Número">
+        </div>
+
+        <div id="cep">
+            <label>Informe o CEP (somente números)</label>
+            <input type="text" name="cep" maxlength="8" pattern="[0-9]{8}" inputmode="numeric" placeholder="CEP (somente números)">
+        </div>
+
+        <div id="cidade">
+            <label>Informe a cidade</label>
+            <input type="text" name="cidade" maxlength="60" placeholder="Cidade" required>
+        </div>
+
+        <div id="estado">
+            <label>Informe o estado (UF)</label>
+            <input type="text" name="estado" maxlength="2" placeholder="Estado (UF)" required>
+        </div>
+
+        <div id="cpf_aluno">
+            <label>Informe o CPF do aluno (somente números)</label>
+            <input type="text" name="cpf_aluno" maxlength="11" pattern="[0-9]{11}" inputmode="numeric" placeholder="CPF do aluno" required>
+        </div>
+
+        <button type="submit">Cadastrar</button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

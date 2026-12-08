@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Aluno</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="conteudo">
+
+    <h1>Cadastrar Aluno</h1>
+
+    <form action="inserirAluno.jsp" method="post">
+
+        <div>
+            <label>CPF (somente números)</label>
+            <input type="text" name="cpf_aluno" maxlength="11" pattern="[0-9]{11}" inputmode="numeric" placeholder="CPF (somente números)" required>
+        </div>
+
+        <div>
+            <label>Nome do aluno</label>
+            <input type="text" name="nome" maxlength="100" placeholder="Nome do aluno" required>
+        </div>
+
+        <div>
+            <label>Data de nascimento</label>
+            <input type="date" name="data_nascimento">
+        </div>
+
+        <div id="botoes">
+            <button type="submit">Cadastrar</button>
+            <a class="btn cinza" href="listarAluno.jsp">Ver alunos</a>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
+

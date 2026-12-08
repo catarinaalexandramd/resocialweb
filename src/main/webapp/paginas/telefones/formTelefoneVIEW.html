@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Telefone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="conteudo">
+
+    <h1>Cadastrar Telefone</h1>
+
+    <form action="inserirTelefone.jsp" method="post">
+
+        <div id="num_telefone">
+            <label>Informe o número do telefone (com DDD)</label>
+            <input type="text" name="num_telefone" maxlength="15" placeholder="Número (com DDD)" required>
+        </div>
+
+        <div id="cpf_aluno">
+            <label>Informe o CPF do aluno (somente números)</label>
+            <input type="text" name="cpf_aluno" maxlength="11" pattern="[0-9]{11}" inputmode="numeric" placeholder="CPF do aluno" required>
+        </div>
+
+        <button type="submit">Cadastrar</button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

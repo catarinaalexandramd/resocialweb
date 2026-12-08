@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Matrícula</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="conteudo">
+
+    <h1>Cadastrar Matrícula</h1>
+
+    <form action="inserirMatricula.jsp" method="post">
+
+        <div id="cod_matricula">
+            <label>Informe o código da matrícula</label>
+            <input type="number" name="cod_matricula" required>
+        </div>
+
+        <div id="situacao">
+            <label>Informe a situação</label>
+            <input type="text" name="situacao" maxlength="50" placeholder="Situação" required>
+        </div>
+
+        <div id="ira">
+            <label>Informe o IRA</label>
+            <input type="number" name="ira" required>
+        </div>
+
+        <div id="data_ingresso">
+            <label>Informe a data de ingresso</label>
+            <input type="datetime-local" name="data_ingresso" required>
+        </div>
+
+        <div id="data_conclusao">
+            <label>Informe a data de conclusão</label>
+            <input type="datetime-local" name="data_conclusao">
+        </div>
+
+        <div id="cpf_aluno">
+            <label>Informe o CPF do aluno (somente números)</label>
+            <input type="text" name="cpf_aluno" maxlength="11" pattern="[0-9]{11}" inputmode="numeric" placeholder="CPF do aluno" required>
+        </div>
+
+        <div id="cod_curso">
+            <label>Informe o código do curso</label>
+            <input type="number" name="cod_curso" required>
+        </div>
+
+        <button type="submit">Cadastrar</button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
